@@ -17,4 +17,4 @@ def test_home_page():
     assert response.status_code == 200
     # TODO (Mission 4): after you change MESSAGE in app.py, update this line
     # so the test checks YOUR new message.
-    assert b"Hello ruba from cicd-flask-lab" in response.data
+    assert b"Welcom to ci\cd ! " in response.data
