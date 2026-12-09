@@ -183,15 +183,17 @@ ____________________
 ## Mission 6 - Connect Jenkins to Your main Branch
 
 Commands used:
-
+git add . 
+git commit 
+git push 
 ____________________
 
 What happened:
-
+Building in Jenkins and viewing the success of the job
 ____________________
 
 What I learned:
-
+Using the cron syntax with the Poll SCM feature
 ____________________
 
 Problem I faced:
@@ -205,11 +207,11 @@ ____________________
 ## Mission 7 - Watch the Automatic Pipeline
 
 Commands used:
-
+no commandes used 
 ____________________
 
 What happened:
-
+Pipeline Success
 ____________________
 
 What I learned:
@@ -225,33 +227,39 @@ How I fixed it:
 ____________________
 
 Image name in last-image.txt:
-
+devops-flask-app:1
 ____________________
 
 What event caused Jenkins to start the real pipeline?
-
+Using cron syntax with poll SCM
 ____________________
 
 Why did we not use a GitHub webhook in this local lab?
-
+Because my computer is running locally on localhost:8080 it is not published to the public internet
 ____________________
 
 Why is the Docker image tag different between Jenkins builds?
-
+Because we linked the tag to the automated build process such that every build operation receives a new number
 ____________________
 
 What did Jenkins automate that you previously did manually?
-
+Monitoring the GitHub repository and fetching the code Running automated tests Building a Docker image with a new version number Saving and archiving information about the built image
 ____________________
 
 ## Mission 8 - Broken Pipeline Challenge
 
 Commands used:
+git switch main
+git pull
+git switch -c challenge/failing-test
+git add .
+git commit -m "Create failing CI test challenge"
+git push -u origin challenge/failing-test
 
 ____________________
 
 What happened:
-
+Jenkins fetched the code from GitHub but the build failed.
 ____________________
 
 What I learned:
@@ -259,23 +267,23 @@ What I learned:
 ____________________
 
 Problem I faced:
-
+Jenkins did not recognize the new branch.
 ____________________
 
 How I fixed it:
-
+Jenkins did not recognize the new branch
 ____________________
 
 Was a new Docker image created?
-
+No no new Docker image was created
 ____________________
 
 Why did the later stages not run?
-
+Because the Test stage failed, causing Jenkins to abort the pipeline and skip all subsequent stages
 ____________________
 
 Which stage protected you from building the broken application?
-
+The Test stage which runs pytest
 ____________________
 
 ## Mission 9 - Final CI/CD Challenge
