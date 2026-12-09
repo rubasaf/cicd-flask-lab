@@ -4,7 +4,7 @@ Name: ____________________
 
 GitHub username: ____________________
 
-Repository URL: ____________________
+Repository URL: _____________https://github.com/rubasaf/cicd-flask-lab_______
 
 Use short sentences. Add the answers requested in the assignment.
 Keep passwords, tokens, and private keys out of this report.
@@ -252,19 +252,28 @@ ____________________
 ## Mission 9 - Final CI/CD Challenge
 
 Commands used:
-
+ git switch -c 
+ nano app.py
+nano tests/test_app.py
+python3 -m venv .venv
+source .venv/bin/activate
+python app.py
+git add
+git commit 
+git push
 ____________________
 
 What happened:
-
+Jenkins pulls changes from GitHub and performs a new build process.
 ____________________
 
 What I learned:
 
 ____________________
 
-Problem I faced:
 
+Problem I faced:
+no poplem
 ____________________
 
 How I fixed it:
@@ -274,19 +283,19 @@ ____________________
 ## Final Questions
 
 In one sentence, what is CI in this lab?
-
+CI is automatically pulling code from GitHub running pytest tests and building the app to verify changes
 ____________________
 
 In one sentence, what part of this workflow feels like CD?
-
+The CD-like part is packaging a release-ready, versioned Docker image and archiving its tag 
 ____________________
 
 If Test fails, why should Build not continue?
-
+o prevent packaging or deploying broken code
 ____________________
 
 If Jenkins is local, what would need to change before GitHub could send it a real webhook?
-
+Jenkins must be exposed to the public internet via a public URL/IP or a tunneling tool like ngrok so GitHub can reach it 
 ____________________
 
 ## Optional Extension - Docker Hub
